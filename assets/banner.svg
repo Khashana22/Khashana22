@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Sayed Khashana, web and API penetration tester. Example of a broken authorization request.">
+<rect width="1200" height="400" rx="14" fill="#0a0d0c"/>
+<g font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<text x="56" y="150" font-size="68" font-weight="700" fill="#f2f5ef">Sayed</text>
+<text x="56" y="222" font-size="68" font-weight="700" fill="#f2f5ef">Khashana</text>
+<text x="58" y="282" font-size="29" fill="#c8f36a">Web &amp; API penetration tester</text>
+<text x="58" y="322" font-size="24" fill="#9ca69f">Find the weakness. Prove the impact.</text>
+</g>
+<rect x="590" y="56" width="554" height="288" rx="10" fill="#121715" stroke="#29312d"/>
+<g font-family="SFMono-Regular,Consolas,Liberation Mono,Menlo,monospace" font-size="23">
+<text x="620" y="108" fill="#f2f5ef">GET /api/orders/<tspan fill="#c8f36a">1042</tspan></text>
+<text x="620" y="144" fill="#9ca69f">Authorization: Bearer user_a</text>
+<path d="M620 170H1114" stroke="#29312d"/>
+<text x="620" y="212" fill="#f2f5ef">HTTP/1.1 <tspan fill="#c8f36a">200 OK</tspan></text>
+<text x="620" y="248" fill="#9ca69f">{ "owner": <tspan fill="#ff8f70">"user_b"</tspan> }</text>
+<text x="620" y="308" fill="#ff8f70">API1:2023 Broken object auth</text>
+</g>
+</svg>

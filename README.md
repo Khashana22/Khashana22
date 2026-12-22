@@ -1,16 +1,38 @@
-## Hi there 👋
+<a href="https://portfoliokhashana.vercel.app/"><img src="assets/banner.svg" alt="Sayed Khashana, web and API penetration tester" width="100%"></a>
 
-<!--
-**Khashana22/Khashana22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I test web applications and APIs, mostly for broken authorization and business logic flaws. My reports show how to reproduce each finding, what it puts at risk and how to fix it. My background is in software engineering, which I study at Delta Technological University in Egypt.
 
-Here are some ideas to get you started:
+**[Portfolio](https://portfoliokhashana.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/sayed-khashana-801bb8238)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Start here
+
+**[SK Security Assessment](https://github.com/Khashana22/SK-Security-Assessment)** is the best example of how I work: a full engagement on a simulated target, from scope and testing to evidence, final report and retest.
+
+## Security work
+
+| Project | What it shows |
+| :--- | :--- |
+| [REST API IDOR CTF](https://github.com/Khashana22/Sayed-Khashana-REST-API-IDOR-CTF) | A deliberately vulnerable API for practising IDOR / BOLA (OWASP API1:2023) |
+| [Web & API Pentest Case Study](https://github.com/Khashana22/web-api-pentest-case-study-lab) | Eight findings with evidence, fixes and regression tests |
+| [Attack Surface Intelligence](https://github.com/Khashana22/khashana-attack-surface-intelligence) | Asset inventory, risk scoring and change tracking |
+| [AcmeFlow Report](https://github.com/Khashana22/pentest) | A penetration-test report presented as an interactive web app |
+| [Pentest Playbook](https://github.com/Khashana22/Pentest-Playbook) | Recon, fuzzing, XSS and SQL injection notes in Arabic |
+
+These projects use simulated targets and data. I only test systems I have permission to test.
+
+I also build software: [Power Gym](https://github.com/Khashana22/power-gym) is a gym management system in Next.js, NestJS and PostgreSQL.
+
+## What I test
+
+- **Authorization:** IDOR / BOLA, function-level access, privilege escalation
+- **Authentication:** sessions, JWT, OAuth flows
+- **Input handling:** XSS, SQL injection
+- **Business logic:** workflow abuse, missing server-side checks
+
+**Tools:** Burp Suite, Nmap, Nuclei, ffuf, sqlmap, Wireshark, Python, TypeScript, Docker
+
+## Certificates
+
+- [Certified Ethical Hacker (CEH)](https://github.com/Khashana22/portfolio/blob/main/assets/ceh-certificate.jpeg), EC-Council, 2025
+- [Ethical Hacking, 72 hours](https://github.com/Khashana22/portfolio/blob/main/assets/nti-ethical-hacking.jpeg), National Telecommunication Institute
+- [eCPPTv3 Prep](https://github.com/Khashana22/portfolio/blob/main/assets/ecpptv3-prep.png) and [OT CyberSecurity Foundations](https://github.com/Khashana22/portfolio/blob/main/assets/ot-cybersecurity-foundations.jpeg), Netriders
