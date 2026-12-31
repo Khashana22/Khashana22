@@ -6,12 +6,15 @@ I test web applications and APIs, mostly for broken authorization and business l
 
 ## Start here
 
-**[SK Security Assessment](https://github.com/Khashana22/SK-Security-Assessment)** is the best example of how I work: a full engagement on a simulated target, from scope and testing to evidence, final report and retest.
+**[Khashana Security](https://github.com/Khashana22/khashana-security)** is a training platform for web and API security research that I designed and built, in English and Arabic. Progress counts only when the platform has verified the result, and the path ends with a certificate that anybody can check. **[Open the platform](https://khashana-security.vercel.app)**
+
+**[SK Security Assessment](https://github.com/Khashana22/SK-Security-Assessment)** is the best example of how I test: a full engagement on a simulated target, from scope and testing to evidence, final report and retest.
 
 ## Security work
 
 | Project | What it shows |
 | :--- | :--- |
+| [Khashana Security](https://github.com/Khashana22/khashana-security) | A bilingual training platform with verified progress, reviewed reports and signed certificates |
 | [REST API IDOR CTF](https://github.com/Khashana22/Sayed-Khashana-REST-API-IDOR-CTF) | A deliberately vulnerable API for practising IDOR / BOLA (OWASP API1:2023) |
 | [Web & API Pentest Case Study](https://github.com/Khashana22/web-api-pentest-case-study-lab) | Eight findings with evidence, fixes and regression tests |
 | [Attack Surface Intelligence](https://github.com/Khashana22/khashana-attack-surface-intelligence) | Asset inventory, risk scoring and change tracking |
